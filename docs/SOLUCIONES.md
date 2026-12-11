@@ -45,3 +45,7 @@ El panel usa el último costo. Con 17 unidades a S/ 4 de costo, el valor del sto
 ## Comprobar un respaldo antes de cambiar de PC
 
 Anota el código y saldo de un artículo y el correlativo de un movimiento. Restaura la copia en el equipo de destino, entra con la contraseña asociada y comprueba esos datos en Productos e Historial. Conserva el equipo de origen y la copia externa hasta terminar la revisión.
+
+## Consultar las descargas de una versión
+
+En los [datos públicos de la versión 1.1.0](https://api.github.com/repos/matedor159/almacen-mvp/releases/tags/v1.1.0), localiza cada archivo por `name` y lee su `download_count`. El EXE y el ZIP contienen el instalador. El archivo SHA256SUMS contiene las huellas de verificación. Una misma persona puede descargar varias veces.
