@@ -25,3 +25,7 @@ Descarga la [plantilla de productos](Plantilla-productos.xlsx). Conserva la prim
 ## La hoja contiene fórmulas
 
 Trabaja sobre una copia del libro. En Excel, copia las celdas calculadas y elige **Pegado especial → Valores** sobre la selección. Guarda la copia y vuelve a validarla en **Productos → Importar Excel**.
+
+## Aparece un código duplicado
+
+Busca el código en dos sitios: en la columna Código de la plantilla y en Productos. Si dos filas describen artículos distintos, asigna un código único a cada uno. Si el artículo ya existe y acaba de llegar más mercadería, registra una entrada con su código existente.
