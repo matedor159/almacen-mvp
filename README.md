@@ -10,7 +10,7 @@
 
 ## Instalación
 
-1. Descarga [**Almacen-MVP-1.1.0-Windows.zip**](https://github.com/matedor159/almacen-mvp/releases/download/v1.1.0/Almacen-MVP-1.1.0-Windows.zip) desde [Releases](https://github.com/matedor159/almacen-mvp/releases). Si ya tienes el ZIP de Windows, comienza en el siguiente paso.
+1. Descarga [**Almacen-MVP-1.2.0-Windows.zip**](https://github.com/matedor159/almacen-mvp/releases/download/v1.2.0/Almacen-MVP-1.2.0-Windows.zip) desde [Releases](https://github.com/matedor159/almacen-mvp/releases). Si ya tienes el ZIP de Windows, comienza en el siguiente paso.
 2. En Windows 10 u 11 de 64 bits, haz clic derecho sobre el ZIP y elige **Extraer todo**. La aplicación utiliza .NET Framework 4.x.
 3. Abre **Instalar-Almacen-MVP.exe**, revisa la carpeta de destino y sigue el asistente. Al terminar, abre **Almacén MVP** desde Inicio.
 4. En una instalación nueva, crea una contraseña de al menos ocho caracteres para **admin**. Guárdala en un lugar seguro. Si ya tenías datos, usa tu contraseña anterior.
@@ -18,6 +18,9 @@
 > ⚠️ Esta compilación carece de firma digital de confianza. Si Windows la bloquea, mantén las protecciones activas y consulta con el administrador de tu equipo. La licencia de uso y la firma de Windows cumplen funciones distintas.
 
 ![Asistente de instalación con selección de destino](docs/imagenes/instalacion.png)
+
+## Novedades de la versión 1.2
+Desde Productos puedes contar existencias por categoría y guardar un borrador. Abre una ficha y pulsa **Kardex** para seguir el saldo inicial, las entradas, las salidas y los ajustes con su responsable.
 
 ## Tu primer recorrido
 
@@ -53,4 +56,6 @@ Encontrarás la aplicación y el instalador en `src\bin`. El código se organiza
 En [MVP Labs](https://mvplabs.pe) desarrollamos software a medida para empresas. Esta demostración gratuita muestra cómo conectamos tareas cotidianas de almacén, desde recibir mercadería hasta documentar una entrega y revisar el saldo.
 
 © 2026 MVP Labs · [Licencia gratuita de uso local](LICENSE.md). Permite el uso personal y empresarial interno. La redistribución tiene condiciones específicas.
+
+
 

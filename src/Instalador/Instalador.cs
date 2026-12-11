@@ -80,7 +80,7 @@ namespace MvpInstalador
             {
                 registro.SetValue("DisplayName", "Almacén MVP");
                 registro.SetValue("Publisher", MvpAlmacen.Editor.Nombre);
-                registro.SetValue("DisplayVersion", "1.1.0");
+                registro.SetValue("DisplayVersion", "1.2.0");
                 registro.SetValue("InstallLocation", ruta);
                 registro.SetValue("DisplayIcon", ejecutable);
                 registro.SetValue("UninstallString", "\"" + quitar + "\" --desinstalar");
@@ -390,3 +390,4 @@ namespace MvpInstalador
         }
     }
 }
+

@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 1.2.0 · 11 de diciembre de 2026
+
+- Conteo físico por categoría con borrador local, revisión de diferencias y ajustes correlativos.
+- Kardex por producto con saldo acumulado en orden de registro.
+- Exportación de las actas de conteo a Excel.
+
 ## 1.1.0 · 10 de diciembre de 2026 · Preparada para publicación
 
 - El administrador crea su propia contraseña en el primer acceso de una instalación nueva. Las instalaciones existentes conservan la suya.
@@ -15,3 +21,4 @@
 - Importación y exportación de Excel, respaldos y desinstalador.
 
 Este historial resume los cambios del proyecto. La versión interna no corresponde a una publicación previa en GitHub.
+

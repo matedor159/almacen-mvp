@@ -78,6 +78,7 @@ namespace MvpAlmacen
             acciones.Controls.Add(grupoExcel);
             Agregar(acciones);
             var herramientas = Ui.Fila();
+            herramientas.Controls.Add(Ui.Accion("Conteo físico", "✓", () => Ejecutar(ConteoFisico)));
             herramientas.Controls.Add(Ui.Accion("Registrar entrada", "\uE896", () => Registro(true)));
             herramientas.Controls.Add(Ui.Accion("Registrar salida", "\uE898", () => Registro(false)));
             herramientas.Controls.Add(Ui.Accion("Imprimir inventario", "\uE749", () => Ejecutar(() =>
@@ -139,6 +140,7 @@ namespace MvpAlmacen
         {
             Pantalla("Detalle del producto", "Productos  /  " + p.Codigo);
             var barra = Ui.Fila();
+            barra.Controls.Add(Ui.Accion("Kardex", "≡", () => Ejecutar(() => Kardex(p))));
             barra.Controls.Add(Ui.Accion("Editar producto", "", () => Ejecutar(() => Editar(p))));
             barra.Controls.Add(Ui.Accion("Volver a productos", "", Inventario));
             Agregar(barra);
@@ -183,3 +185,4 @@ namespace MvpAlmacen
 
     }
 }
+

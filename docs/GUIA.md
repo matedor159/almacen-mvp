@@ -56,3 +56,11 @@ En **Productos**, busca el cuaderno. Deben quedar **17 unidades**. A S/ 4 de úl
 Las capturas ilustran una empresa de ejemplo. Los nombres, las cifras y algunos controles pueden variar según la versión.
 
 ¿Tienes problemas al instalar, importar o restaurar? Consulta las [soluciones frecuentes](SOLUCIONES.md).
+
+## 7. Conteo físico y Kardex
+
+Desde Productos abre **Conteo físico**. Puedes filtrar por categoría. Escribe solamente las cantidades observadas. Deja en blanco los productos pendientes y escribe 0 si no queda ninguna unidad. **Guardar borrador** conserva las cantidades al cerrar sin modificar el stock. Vuelve al mismo panel para continuar.
+
+Completa el responsable y el motivo de las diferencias. Pulsa **Aplicar conteo**, revisa las filas de todas las categorías y confirma. Si cambió el saldo durante un borrador, selecciona esa fila, pulsa **Actualizar base de fila** y vuelve a contar el producto. Cada acta confirmada recibe un número AJU y queda incluida en la hoja Conteos del Excel.
+
+Ejemplo: con saldo 20 y conteo físico 18, el ajuste es −2. Abre la fila del producto y pulsa **Kardex** para ver el correlativo, responsable, motivo y saldo 18. El Kardex sigue el orden de registro, incluso si después ingresas un documento con fecha anterior. Los ajustes físicos no se suman a las compras ni a los vales de salida.

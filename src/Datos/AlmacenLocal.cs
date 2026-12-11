@@ -28,7 +28,7 @@ namespace MvpAlmacen
         public decimal Total { get { return Lineas.Sum(l => l.Cantidad * l.Costo); } }
     }
 
-    public sealed class Datos
+    public sealed partial class Datos
     {
         public string Sal, Clave, Logo, NombreEmpresa, FotoPerfil, NombrePerfil;
         public bool ModoOscuro;
@@ -43,7 +43,7 @@ namespace MvpAlmacen
                 .Where(l => l.Codigo == p.Codigo).Sum(l => l.Cantidad);
         }
 
-        public decimal Stock(Producto p) { return p.Inicial + Cantidad(p, true) - Cantidad(p, false); }
+        public decimal Stock(Producto p) { return p.Inicial + Cantidad(p, true) - Cantidad(p, false) + AjusteAcumulado(p.Codigo); }
 
         public string Estado(Producto p)
         {
@@ -154,3 +154,4 @@ namespace MvpAlmacen
         }
     }
 }
+

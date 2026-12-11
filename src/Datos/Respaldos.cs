@@ -55,6 +55,15 @@ namespace MvpAlmacen
                 if (copia.Movimientos.Any(m => m == null || m.Lineas == null || m.Lineas.Count == 0 ||
                     m.Lineas.Any(l => l == null || !codigos.Contains(l.Codigo) || l.Cantidad <= 0 || l.Costo < 0)))
                     throw new InvalidDataException("El historial del respaldo contiene líneas inválidas.");
+                var actas = copia.Actas().ToList();
+                if (actas.Any(a => a == null || a.Lineas == null || a.Lineas.Count == 0 || a.MovimientosPrevios < 0 ||
+                        a.MovimientosPrevios > copia.Movimientos.Count || string.IsNullOrWhiteSpace(a.Id)) ||
+                    actas.Select(a => a.Id).Distinct().Count() != actas.Count)
+                    throw new InvalidDataException("El respaldo contiene actas de conteo inválidas.");
+                foreach (var filas in actas.Select(a => a.Lineas).Concat(new[] { copia.Borrador }).Where(f => f != null))
+                    if (filas.Any(l => l == null || !codigos.Contains(l.Codigo) || l.Fisico < 0) ||
+                        filas.Select(l => l.Codigo).Distinct().Count() != filas.Count)
+                        throw new InvalidDataException("El respaldo contiene mediciones inválidas.");
                 return copia;
             }
         }
@@ -87,3 +96,4 @@ namespace MvpAlmacen
         }
     }
 }
+

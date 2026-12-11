@@ -43,8 +43,12 @@ namespace MvpAlmacen
                     p.Unidad, p.Inicial, p.Minimo, datos.Cantidad(p, true), datos.Cantidad(p, false), stock,
                     datos.Estado(p), p.Costo, p.Precio, stock * p.Costo, "" });
             }
+            var ajustes = new Hoja("Conteos", "Correlativo", "Fecha", "Responsable", "Motivo", "Código", "Base", "Físico", "Diferencia");
+            foreach (var a in datos.Actas())
+                foreach (var l in a.Lineas)
+                    ajustes.Filas.Add(new object[] { a.Id, a.Fecha, a.Responsable, a.Motivo, l.Codigo, l.Base, l.Fisico, l.Fisico-l.Base });
             var hojas = new[] { productos, Movimientos("Entradas", datos.Movimientos.Where(m => m.Entrada)),
-                Movimientos("Salidas", datos.Movimientos.Where(m => !m.Entrada)) };
+                Movimientos("Salidas", datos.Movimientos.Where(m => !m.Entrada)), ajustes };
             var indicadores = new object[] { datos.Productos.Count, datos.Productos.Sum(p => datos.Stock(p)),
                 datos.Movimientos.Where(m => m.Entrada).SelectMany(m => m.Lineas).Sum(l => l.Cantidad),
                 datos.Movimientos.Where(m => !m.Entrada).SelectMany(m => m.Lineas).Sum(l => l.Cantidad),
@@ -419,3 +423,4 @@ namespace MvpAlmacen
         }
     }
 }
+
