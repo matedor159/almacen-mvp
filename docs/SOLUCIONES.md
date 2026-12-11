@@ -9,3 +9,7 @@ La edición 1.1.0 se distribuye sin firma digital de confianza. Descarga la vers
 ## Comprobar la descarga
 
 Abre PowerShell en la carpeta descargada y ejecuta `Get-FileHash -Algorithm SHA256 -LiteralPath .\Instalar-Almacen-MVP.exe`. Compara el resultado completo con la línea del mismo archivo en `SHA256SUMS.txt` de esa versión. Si difiere, descarga ambos archivos de nuevo antes de abrir el instalador.
+
+## El asistente no pide crear contraseña
+
+La contraseña inicial se crea al abrir un almacén nuevo. Si conservaste los datos al reinstalar, entra con `admin` y la contraseña de ese almacén. Después de restaurar una copia, usa la contraseña vigente cuando se creó.
