@@ -54,3 +54,5 @@ En **Productos**, busca el cuaderno. Deben quedar **17 unidades**. A S/ 4 de úl
 - **Para desinstalar** · Cierra el programa y busca Almacén MVP en las aplicaciones instaladas de Windows. Elige Desinstalar. Marca la eliminación de datos únicamente si deseas borrarlos y ya comprobaste tu copia externa.
 
 Las capturas ilustran una empresa de ejemplo. Los nombres, las cifras y algunos controles pueden variar según la versión.
+
+¿Tienes problemas al instalar, importar o restaurar? Consulta las [soluciones frecuentes](SOLUCIONES.md).
