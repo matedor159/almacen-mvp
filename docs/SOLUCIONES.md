@@ -21,3 +21,7 @@ Comprueba si hay otra ventana de Almacén MVP en la barra de tareas. Guarda el m
 ## Excel rechaza los encabezados
 
 Descarga la [plantilla de productos](Plantilla-productos.xlsx). Conserva la primera fila y el orden de sus diez columnas. Pega los artículos desde la segunda fila y guarda en formato `.xlsx`. El libro de reporte lleva indicadores y tiene otra estructura.
+
+## La hoja contiene fórmulas
+
+Trabaja sobre una copia del libro. En Excel, copia las celdas calculadas y elige **Pegado especial → Valores** sobre la selección. Guarda la copia y vuelve a validarla en **Productos → Importar Excel**.
