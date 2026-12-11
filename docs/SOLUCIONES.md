@@ -29,3 +29,7 @@ Trabaja sobre una copia del libro. En Excel, copia las celdas calculadas y elige
 ## Aparece un código duplicado
 
 Busca el código en dos sitios: en la columna Código de la plantilla y en Productos. Si dos filas describen artículos distintos, asigna un código único a cada uno. Si el artículo ya existe y acaba de llegar más mercadería, registra una entrada con su código existente.
+
+## Una fila tiene datos incompletos
+
+Verifica código, producto y unidad. En los campos numéricos escribe cantidades e importes positivos o cero. Por ejemplo, introduce `4` como costo y `12` como cantidad inicial. Deja el símbolo de moneda fuera de la celda.
