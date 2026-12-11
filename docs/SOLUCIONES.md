@@ -37,3 +37,7 @@ Verifica código, producto y unidad. En los campos numéricos escribe cantidades
 ## El stock no coincide con las entradas de la semana
 
 El stock actual incorpora el saldo inicial y los movimientos anteriores. Si había 12 unidades, recibiste 8 y entregaste 3, el saldo es 17. Al revisar el resumen semanal, compara entradas y salidas con las fechas de sus historiales.
+
+## El valor del inventario difiere del precio de venta
+
+El panel usa el último costo. Con 17 unidades a S/ 4 de costo, el valor del stock del producto es S/ 68, aunque su precio de venta sea S/ 6. Revisa el último costo registrado antes de investigar una diferencia.
