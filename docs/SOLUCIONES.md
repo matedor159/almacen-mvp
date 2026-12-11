@@ -13,3 +13,7 @@ Abre PowerShell en la carpeta descargada y ejecuta `Get-FileHash -Algorithm SHA2
 ## El asistente no pide crear contraseña
 
 La contraseña inicial se crea al abrir un almacén nuevo. Si conservaste los datos al reinstalar, entra con `admin` y la contraseña de ese almacén. Después de restaurar una copia, usa la contraseña vigente cuando se creó.
+
+## No se puede abrir el almacén
+
+Comprueba si hay otra ventana de Almacén MVP en la barra de tareas. Guarda el movimiento que estés preparando y cierra esa ventana antes de volver a abrir la aplicación. El programa bloquea el archivo de sesión para impedir escrituras simultáneas.
