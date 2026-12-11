@@ -17,3 +17,7 @@ La contraseña inicial se crea al abrir un almacén nuevo. Si conservaste los da
 ## No se puede abrir el almacén
 
 Comprueba si hay otra ventana de Almacén MVP en la barra de tareas. Guarda el movimiento que estés preparando y cierra esa ventana antes de volver a abrir la aplicación. El programa bloquea el archivo de sesión para impedir escrituras simultáneas.
+
+## Excel rechaza los encabezados
+
+Descarga la [plantilla de productos](Plantilla-productos.xlsx). Conserva la primera fila y el orden de sus diez columnas. Pega los artículos desde la segunda fila y guarda en formato `.xlsx`. El libro de reporte lleva indicadores y tiene otra estructura.
