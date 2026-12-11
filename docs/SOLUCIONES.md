@@ -33,3 +33,7 @@ Busca el código en dos sitios: en la columna Código de la plantilla y en Produ
 ## Una fila tiene datos incompletos
 
 Verifica código, producto y unidad. En los campos numéricos escribe cantidades e importes positivos o cero. Por ejemplo, introduce `4` como costo y `12` como cantidad inicial. Deja el símbolo de moneda fuera de la celda.
+
+## El stock no coincide con las entradas de la semana
+
+El stock actual incorpora el saldo inicial y los movimientos anteriores. Si había 12 unidades, recibiste 8 y entregaste 3, el saldo es 17. Al revisar el resumen semanal, compara entradas y salidas con las fechas de sus historiales.
