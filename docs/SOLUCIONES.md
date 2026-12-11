@@ -41,3 +41,7 @@ El stock actual incorpora el saldo inicial y los movimientos anteriores. Si hab�
 ## El valor del inventario difiere del precio de venta
 
 El panel usa el último costo. Con 17 unidades a S/ 4 de costo, el valor del stock del producto es S/ 68, aunque su precio de venta sea S/ 6. Revisa el último costo registrado antes de investigar una diferencia.
+
+## Comprobar un respaldo antes de cambiar de PC
+
+Anota el código y saldo de un artículo y el correlativo de un movimiento. Restaura la copia en el equipo de destino, entra con la contraseña asociada y comprueba esos datos en Productos e Historial. Conserva el equipo de origen y la copia externa hasta terminar la revisión.
